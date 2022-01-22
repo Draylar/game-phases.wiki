@@ -5,10 +5,10 @@ Game Phases is the new way to structure progression in your modpack. By limiting
 The Game Phases wiki is split into practical examples and documentation. You can visit the practical examples for a quick walkthrough on the mod as a whole piece, or look at the documentation for methods to get specifics.
 
 ### **Practical**
-- Getting started
+- [Getting started](https://github.com/Draylar/game-phases/wiki/Getting-Started)
 - Gating content based on progression
 - Interacting through KubeJS
-- Granting phases through advancements
+- [Granting phases through advancements](https://github.com/Draylar/game-phases/wiki/Advancements)
 
 ### **Documentation**
 - Items
