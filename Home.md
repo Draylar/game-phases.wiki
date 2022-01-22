@@ -7,7 +7,7 @@ The Game Phases wiki is split into practical examples and documentation. You can
 ### **Practical**
 - [Getting started](https://github.com/Draylar/game-phases/wiki/Getting-Started)
 - Gating content based on progression
-- Interacting through KubeJS
+- [Interacting through KubeJS](https://github.com/Draylar/game-phases/wiki/KubeJS-Practical)
 - [Granting phases through advancements](https://github.com/Draylar/game-phases/wiki/Advancements)
 
 ### **Documentation**
