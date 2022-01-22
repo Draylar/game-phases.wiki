@@ -9,6 +9,7 @@ The Game Phases wiki is split into practical examples and documentation. You can
 - Gating content based on progression
 - [Interacting through KubeJS](https://github.com/Draylar/game-phases/wiki/KubeJS-Practical)
 - [Granting phases through advancements](https://github.com/Draylar/game-phases/wiki/Advancements)
+- [Phase Dependencies](https://github.com/Draylar/game-phases/wiki/Phase-Dependencies)
 
 ### **Documentation**
 - Items
