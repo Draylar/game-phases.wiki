@@ -15,7 +15,9 @@ You can grant players a Phase based on advancement criteria. Here is a simple ex
       "conditions": {
         "items": [
           {
-            "item": "minecraft:cobblestone"
+            "items": [
+              "minecraft:cobblestone"
+            ]
           }
         ]
       }
